@@ -1,0 +1,1 @@
+# Herzlich Willkommen Herzlich Willkommen im Wiki des Medical Departments von [PrimeRP](https://discord.gg/primerp)
